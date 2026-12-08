@@ -1,6 +1,6 @@
 {
- "total": 346,
- "current_streak": 5,
+ "total": 347,
+ "current_streak": 6,
  "longest_streak": 63,
  "best_day": {
   "date": "2026-10-04",
@@ -1835,6 +1835,11 @@
   },
   {
    "date": "2026-12-07",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-08",
    "level": 0,
    "count": 0
   }
