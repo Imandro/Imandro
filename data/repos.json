@@ -1,11 +1,23 @@
 [
  {
+  "name": "SistemaJCEL",
+  "description": null,
+  "language": "Python",
+  "stargazers_count": 0,
+  "forks_count": 0,
+  "pushed_at": "2026-12-13T02:00:48Z",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/Imandro/SistemaJCEL",
+  "topics": []
+ },
+ {
   "name": "Imandro",
   "description": "Creador de Conecta+ (2 000 usuarios en Latinoamérica), Alivia, duAI y NanoAgent. Python · TypeScript · React · AWS. ",
   "language": "Python",
   "stargazers_count": 1,
   "forks_count": 0,
-  "pushed_at": "2026-12-11T23:22:47Z",
+  "pushed_at": "2026-12-12T22:04:00Z",
   "fork": false,
   "archived": false,
   "html_url": "https://github.com/Imandro/Imandro",
