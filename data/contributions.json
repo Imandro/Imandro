@@ -1,5 +1,5 @@
 {
- "total": 356,
+ "total": 357,
  "current_streak": 2,
  "longest_streak": 63,
  "best_day": {
@@ -1846,7 +1846,12 @@
   {
    "date": "2026-12-16",
    "level": 1,
-   "count": 1
+   "count": 2
+  },
+  {
+   "date": "2026-12-17",
+   "level": 0,
+   "count": 0
   }
  ]
 }
