@@ -4,48 +4,45 @@ Ciberseguridad, DevOps y desarrollo de software.
 
 ## Stack
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="40" height="40" alt="Rust" title="Rust" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="40" height="40" alt="C" title="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" title="C#" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" width="40" height="40" alt="Ruby" title="Ruby" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" width="40" height="40" alt="Swift" title="Swift" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="40" height="40" alt="Kotlin" title="Kotlin" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="40" height="40" alt="Dart" title="Dart" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="40" height="40" alt="Bash" title="Bash" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" width="40" height="40" alt="React Native" title="React Native" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="40" height="40" alt="Expo Go" title="Expo Go" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="40" height="40" alt="Android" title="Android" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" width="40" height="40" alt="Apple" title="Apple" />
-  <img src="https://cdn.simpleicons.org/pwa/5A0FC8" width="40" height="40" alt="PWA" title="PWA" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" title="SQLite" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB" title="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="40" height="40" alt="AWS" title="AWS" />
-  <img src="https://api.iconify.design/logos/aws-s3.svg" width="40" height="40" alt="Amazon S3" title="Amazon S3" />
-  <img src="https://api.iconify.design/logos/aws-ec2.svg" width="40" height="40" alt="Amazon EC2" title="Amazon EC2" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="40" height="40" alt="Azure" title="Azure" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" width="40" height="40" alt="Vercel" title="Vercel" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/railway/railway-original.svg" width="40" height="40" alt="Railway" title="Railway" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux" />
-  <img src="https://cdn.simpleicons.org/claude/D97757" width="40" height="40" alt="Claude" title="Claude" />
-  <img src="https://api.iconify.design/cbi/claude-clawd.svg?color=%23d97757" width="40" height="40" alt="Clawd" title="Clawd (mascota de Claude Code)" />
-  <img src="https://cdn.simpleicons.org/opencode/111111" width="40" height="40" alt="OpenCode" title="OpenCode" />
-  <img src="https://api.iconify.design/logos/codex.svg" width="40" height="40" alt="Codex" title="Codex" />
-  <img src="https://cdn.simpleicons.org/modelcontextprotocol/000000" width="40" height="40" alt="MCP" title="MCP (Model Context Protocol)" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="40" height="40" alt="API" title="API" />
-  <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="40" height="40" alt="Cisco" title="Cisco" />
-  <img src="https://cdn.simpleicons.org/autocad/E51050" width="40" height="40" alt="AutoCAD" title="AutoCAD" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="40" height="40" alt="Blender" title="Blender" />
-</p>
+![Python](https://img.shields.io/badge/Python-white?style=flat-square&logo=python&logoColor=3776AB)
+![Rust](https://img.shields.io/badge/Rust-white?style=flat-square&logo=rust&logoColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-white?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-white?style=flat-square&logo=typescript&logoColor=3178C6)
+![C](https://img.shields.io/badge/C-white?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C%2B%2B-white?style=flat-square&logo=cplusplus&logoColor=00599C)
+![C#](https://img.shields.io/badge/C%23-white?style=flat-square&logo=csharp&logoColor=512BD4)
+![Ruby](https://img.shields.io/badge/Ruby-white?style=flat-square&logo=ruby&logoColor=CC342D)
+![Swift](https://img.shields.io/badge/Swift-white?style=flat-square&logo=swift&logoColor=F05138)
+![Kotlin](https://img.shields.io/badge/Kotlin-white?style=flat-square&logo=kotlin&logoColor=7F52FF)
+![Dart](https://img.shields.io/badge/Dart-white?style=flat-square&logo=dart&logoColor=0175C2)
+![Bash](https://img.shields.io/badge/Bash-white?style=flat-square&logo=gnubash&logoColor=4EAA25)
+![React](https://img.shields.io/badge/React-white?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-white?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-white?style=flat-square&logo=nextdotjs&logoColor=000000)
+![Node.js](https://img.shields.io/badge/Node.js-white?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Expo](https://img.shields.io/badge/Expo_Go-white?style=flat-square&logo=expo&logoColor=000020)
+![Android](https://img.shields.io/badge/Android-white?style=flat-square&logo=android&logoColor=3DDC84)
+![Apple](https://img.shields.io/badge/Apple-white?style=flat-square&logo=apple&logoColor=000000)
+![PWA](https://img.shields.io/badge/PWA-white?style=flat-square&logo=pwa&logoColor=5A0FC8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-white?style=flat-square&logo=postgresql&logoColor=4169E1)
+![SQLite](https://img.shields.io/badge/SQLite-white?style=flat-square&logo=sqlite&logoColor=003B57)
+![MongoDB](https://img.shields.io/badge/MongoDB-white?style=flat-square&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-white?style=flat-square&logo=mysql&logoColor=4479A1)
+![AWS](https://img.shields.io/badge/AWS-white?style=flat-square&logo=amazonwebservices&logoColor=232F3E)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-white?style=flat-square&logo=amazons3&logoColor=569A31)
+![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-white?style=flat-square&logo=amazonec2&logoColor=FF9900)
+![Azure](https://img.shields.io/badge/Azure-white?style=flat-square&logo=microsoftazure&logoColor=0078D4)
+![Vercel](https://img.shields.io/badge/Vercel-white?style=flat-square&logo=vercel&logoColor=000000)
+![Railway](https://img.shields.io/badge/Railway-white?style=flat-square&logo=railway&logoColor=0B0D0E)
+![Linux](https://img.shields.io/badge/Linux-white?style=flat-square&logo=linux&logoColor=000000)
+![Claude](https://img.shields.io/badge/Claude-white?style=flat-square&logo=claude&logoColor=D97757)
+![OpenCode](https://img.shields.io/badge/OpenCode-white?style=flat-square&logo=opencode&logoColor=000000)
+![Codex](https://img.shields.io/badge/Codex-white?style=flat-square&logo=openai&logoColor=412991)
+![MCP](https://img.shields.io/badge/MCP-white?style=flat-square&logo=modelcontextprotocol&logoColor=000000)
+![API](https://img.shields.io/badge/API-white?style=flat-square&logo=postman&logoColor=FF6C37)
+![Cisco](https://img.shields.io/badge/Cisco-white?style=flat-square&logo=cisco&logoColor=1BA0D7)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-white?style=flat-square&logo=autocad&logoColor=E51050)
+![Blender](https://img.shields.io/badge/Blender-white?style=flat-square&logo=blender&logoColor=E87D0D)
 
 ## Proyectos
 
@@ -60,4 +57,4 @@ Ciberseguridad, DevOps y desarrollo de software.
 
 ## Contacto
 
-[GitHub](https://github.com/Imandro) · [TikTok](https://www.tiktok.com/@_imandro) · [TikTok](https://www.tiktok.com/@_imandro.dev) · [Instagram](https://instagram.com/_imandro)
+[GitHub](https://github.com/Imandro) · [AliviaApp](https://alivia.lat) · [Instagram](https://instagram.com/_imandro)
