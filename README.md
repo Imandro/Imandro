@@ -1,41 +1,63 @@
-<div align="center">
+# Mario A. Ruiz Alvarez (Imandro)
 
-<img src="./profile.svg" alt="Mario A. Ruiz Alvarez (Imandro): ciberseguridad, DevOps y desarrollo de software" width="100%" />
+Ciberseguridad, DevOps y desarrollo de software.
 
-</div>
+## Stack
 
-### <code>imandro@github ~ $ ls projects/</code>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="40" height="40" alt="Rust" title="Rust" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="40" height="40" alt="C" title="C" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#" title="C#" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" width="40" height="40" alt="Ruby" title="Ruby" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" width="40" height="40" alt="Swift" title="Swift" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="40" height="40" alt="Kotlin" title="Kotlin" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="40" height="40" alt="Dart" title="Dart" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="40" height="40" alt="Bash" title="Bash" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" width="40" height="40" alt="React Native" title="React Native" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="40" height="40" alt="Expo Go" title="Expo Go" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="40" height="40" alt="Android" title="Android" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" width="40" height="40" alt="Apple" title="Apple" />
+  <img src="https://cdn.simpleicons.org/pwa/5A0FC8" width="40" height="40" alt="PWA" title="PWA" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" title="SQLite" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB" title="MongoDB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="40" height="40" alt="AWS" title="AWS" />
+  <img src="https://api.iconify.design/logos/aws-s3.svg" width="40" height="40" alt="Amazon S3" title="Amazon S3" />
+  <img src="https://api.iconify.design/logos/aws-ec2.svg" width="40" height="40" alt="Amazon EC2" title="Amazon EC2" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="40" height="40" alt="Azure" title="Azure" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" width="40" height="40" alt="Vercel" title="Vercel" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/railway/railway-original.svg" width="40" height="40" alt="Railway" title="Railway" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux" />
+  <img src="https://cdn.simpleicons.org/claude/D97757" width="40" height="40" alt="Claude" title="Claude" />
+  <img src="https://api.iconify.design/cbi/claude-clawd.svg?color=%23d97757" width="40" height="40" alt="Clawd" title="Clawd (mascota de Claude Code)" />
+  <img src="https://cdn.simpleicons.org/opencode/111111" width="40" height="40" alt="OpenCode" title="OpenCode" />
+  <img src="https://api.iconify.design/logos/codex.svg" width="40" height="40" alt="Codex" title="Codex" />
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/000000" width="40" height="40" alt="MCP" title="MCP (Model Context Protocol)" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="40" height="40" alt="API" title="API" />
+  <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="40" height="40" alt="Cisco" title="Cisco" />
+  <img src="https://cdn.simpleicons.org/autocad/E51050" width="40" height="40" alt="AutoCAD" title="AutoCAD" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="40" height="40" alt="Blender" title="Blender" />
+</p>
 
-| Proyecto | Qué es | Stack |
-|:--|:--|:--|
-| **[AliviaApp](https://github.com/Imandro/AliviaApp)**<br>[web en vivo](https://alivia.lat) | Refugio digital de bienestar mental para jóvenes. PWA, Android e iOS desde un solo código; 100 % offline, privacidad por diseño y 141 tests. | `React` `TypeScript` `Capacitor` `PostgreSQL` `Azure` |
-| **[ConectaMas](https://github.com/Imandro/ConectaMas)** | Conecta+ — plataforma de conexión para estudiantes de Latinoamérica, con **2 000 usuarios**. | `TypeScript` `PWA` |
-| **[duAI](https://github.com/Imandro/duAI)** | Borra todo rastro de uso de IA en Windows. 100 % local, sin telemetría ni cuentas. | `Python` `Windows` |
-| **[NanoAgent](https://github.com/Imandro/NanoAgent)** | Agente de IA autónomo para programar, escrito en Rust y optimizado para equipos con pocos recursos. | `Rust` `IA` `CLI` |
+## Proyectos
 
-[Ver todos los repositorios →](https://github.com/Imandro?tab=repositories)
+- **[AliviaApp](https://github.com/Imandro/AliviaApp)** — Refugio digital de bienestar mental para jóvenes, offline y privado.
+- **[ConectaMas](https://github.com/Imandro/ConectaMas)** — Plataforma que conecta estudiantes de Latinoamérica (+2 000 usuarios).
+- **[duAI](https://github.com/Imandro/duAI)** — Borra todo rastro de uso de IA en Windows, 100% local.
+- **[NanoAgent](https://github.com/Imandro/NanoAgent)** — Agente de IA autónomo para programar, en Rust y ligero.
 
-### <code>imandro@github ~ $ cat stack.yml</code>
+## Aportes
 
-| Capa | Herramientas |
-|:--|:--|
-| **Lenguajes** | `Python` `TypeScript` `JavaScript` `Dart` `Rust` `SQL` |
-| **Frontend y móvil** | `React` `Vite` `Capacitor` `PWA` `Android nativo` `Offline-first` |
-| **Backend y datos** | `Node.js` `APIs REST` `PostgreSQL` `Neon` `MySQL` `SQL Server` |
-| **DevOps y nube** | `AWS` `Azure` `GitHub Actions` `CI/CD` `Vercel` `Gradle` |
-| **Seguridad** | `Autenticación (scrypt)` `Privacidad por diseño` `Bloqueo biométrico` |
+<img src="https://ghchart.rshah.org/Imandro" alt="Tabla de aportes de Imandro en GitHub" width="100%" />
 
-### <code>imandro@github ~ $ cat now.md</code>
+## Contacto
 
-- Estudiante de Ingeniería en Sistemas de Información en la **UNAN-León** · equipo **DataStorm**.
-- Mantengo **AliviaApp** en producción: Azure, PostgreSQL 16 y apps Android/iOS desde el mismo código.
-- Construyo **NanoAgent**, un agente de programación en Rust para equipos con pocos recursos.
-- Abierto a colaborar en producto con impacto social, seguridad y automatización.
-
-### <code>imandro@github ~ $ contact --open</code>
-
-[GitHub](https://github.com/Imandro) · [AliviaApp en vivo](https://alivia.lat) · [Instagram](https://instagram.com/_imandro)
-
-<div align="center">
-<sub>Perfil hecho a mano con Python y SVG animado · el mapa de contribuciones se actualiza solo, cada día, con GitHub Actions.</sub>
-</div>
+[GitHub](https://github.com/Imandro) · [TikTok](https://www.tiktok.com/@_imandro) · [TikTok](https://www.tiktok.com/@_imandro.dev) · [Instagram](https://instagram.com/_imandro)
