@@ -1,11 +1,23 @@
 [
  {
+  "name": "OpenVideoB",
+  "description": "Un MCP creado con Blood para crear videos con OpenCode.",
+  "language": "Python",
+  "stargazers_count": 0,
+  "forks_count": 0,
+  "pushed_at": "2026-12-31T05:43:14Z",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/Imandro/OpenVideoB",
+  "topics": []
+ },
+ {
   "name": "Imandro",
   "description": "Creador de Conecta+ (2 000 usuarios en Latinoamérica), Alivia, duAI y NanoAgent. Python · TypeScript · React · AWS. ",
   "language": "Python",
   "stargazers_count": 1,
   "forks_count": 0,
-  "pushed_at": "2026-12-31T04:04:57Z",
+  "pushed_at": "2026-12-31T04:05:20Z",
   "fork": false,
   "archived": false,
   "html_url": "https://github.com/Imandro/Imandro",
