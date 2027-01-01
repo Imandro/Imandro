@@ -1,5 +1,29 @@
 [
  {
+  "name": "ConectaMas",
+  "description": "Conecta+ ",
+  "language": "TypeScript",
+  "stargazers_count": 2,
+  "forks_count": 0,
+  "pushed_at": "2026-12-31T18:13:53Z",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/Imandro/ConectaMas",
+  "topics": []
+ },
+ {
+  "name": "Imandro",
+  "description": "Creador de Conecta+ (2 000 usuarios en Latinoamérica), Alivia, duAI y NanoAgent. Python · TypeScript · React · AWS. ",
+  "language": "Python",
+  "stargazers_count": 1,
+  "forks_count": 0,
+  "pushed_at": "2026-12-31T14:27:21Z",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/Imandro/Imandro",
+  "topics": []
+ },
+ {
   "name": "OpenVideoB",
   "description": "Un MCP creado con Blood para crear videos con OpenCode.",
   "language": "Python",
@@ -12,18 +36,6 @@
   "topics": []
  },
  {
-  "name": "Imandro",
-  "description": "Creador de Conecta+ (2 000 usuarios en Latinoamérica), Alivia, duAI y NanoAgent. Python · TypeScript · React · AWS. ",
-  "language": "Python",
-  "stargazers_count": 1,
-  "forks_count": 0,
-  "pushed_at": "2026-12-31T04:05:20Z",
-  "fork": false,
-  "archived": false,
-  "html_url": "https://github.com/Imandro/Imandro",
-  "topics": []
- },
- {
   "name": "SistemaJCEL",
   "description": null,
   "language": "Python",
@@ -33,18 +45,6 @@
   "fork": false,
   "archived": false,
   "html_url": "https://github.com/Imandro/SistemaJCEL",
-  "topics": []
- },
- {
-  "name": "ConectaMas",
-  "description": "Conecta+ ",
-  "language": "TypeScript",
-  "stargazers_count": 2,
-  "forks_count": 0,
-  "pushed_at": "2026-10-28T23:56:20Z",
-  "fork": false,
-  "archived": false,
-  "html_url": "https://github.com/Imandro/ConectaMas",
   "topics": []
  },
  {
